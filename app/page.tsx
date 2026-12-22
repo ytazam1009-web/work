@@ -204,7 +204,7 @@ const structuredData = {
 
 export default function Home() {
   return (
-    <main className="pt-[100px] xl:pt-[180px]">
+    <main className="pt-[100px] xl:pt-[60px]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

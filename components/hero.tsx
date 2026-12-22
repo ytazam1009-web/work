@@ -18,7 +18,7 @@ export default function Hero() {
         {/* BADGE */}
         <div className="inline-flex items-center gap-2 bg-white text-[#0A1F44] px-4 py-2 rounded-full mb-8">
           <Star className="w-4 h-4 text-[#CF142B] fill-[#CF142B]" />
-          Professional Waste Removal Across the Midlands
+          Professional Rubbish Collection Across the Midlands 
           <Star className="w-4 h-4 text-[#CF142B] fill-[#CF142B]" />
         </div>
 
@@ -26,18 +26,18 @@ export default function Hero() {
         <h1 className="text-4xl sm:text-6xl font-extrabold text-white mb-6">
           Waste Removal in{' '}
           <span className="text-[#CF142B]">
-            Birmingham
+           Midlands
           </span>{' '}
-          & Across the Midlands
+          .
         </h1>
 
         {/* DESCRIPTION */}
         <p className="text-base sm:text-xl text-white/90 mb-10 max-w-3xl mx-auto">
-          Looking for reliable waste removal or rubbish collection? GB Waste
+          Looking for a reliable rubbish removal or waste collection? GB Waste
           Removals provides household waste clearance, garden waste collection,
-          commercial rubbish removal, builders waste and bulky item collection
+          commercial rubbish removal, builders waste and bulky items collection
           across Birmingham, Coventry, Leicester, Walsall, Wolverhampton and
-          surrounding Midlands areas.
+          surrounding Midland areas.
         </p>
 
         {/* CTA BUTTON */}
